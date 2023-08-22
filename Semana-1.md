@@ -1,6 +1,3 @@
-<h1 align = "center"> Welcome to the los_salieris_de_betancud_cuarto_semestre wiki! </h1>
-<br>
-
 En la semana 1 del cuarto semestre retomamos las actividades pendientes del 3er semestre, y comenzamos con un proyecto nuevo llamado "e-commerce2022" en la primer clase de JavaScript.
 
 <h1> Clase de Python: </h1>
