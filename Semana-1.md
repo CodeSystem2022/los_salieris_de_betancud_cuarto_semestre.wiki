@@ -2,7 +2,7 @@ En la semana 1 del cuarto semestre retomamos las actividades pendientes del 3er 
 <br>
 
 <h2> Clase de Python: </h2>
-- Aplicación menú Usuario: https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36160
+- Aplicación menú Usuario: [Usuario App](https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36160)
   - Conexión a una base de datos Postgresql
   - CRUD de la tabla persona
   - Menú interactivo en linea de comando
