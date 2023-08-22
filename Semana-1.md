@@ -15,6 +15,9 @@ En la semana 1 del cuarto semestre retomamos las actividades pendientes del 3er 
 
 
 <h2> Clase01 de JavaScript: </h2>
+
+**Commit:**<a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/65d0cc4d9d535ed502b5a93a02b3e616e1985864">65d0cc</a>
+
 <a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36165">E-commerce Básico Parte 01:</a>
 
 <ul>
@@ -25,6 +28,9 @@ En la semana 1 del cuarto semestre retomamos las actividades pendientes del 3er 
 
 
 <h2> Clase01 de Java: </h2>
+
+**Commit:**<a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/e0505dc41e930e447317dc5994e2fc06cb1879e1">e0505d</a>
+
 <a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36212">Aplicación Sistema Estudiantes:</a>
 
 <ul>
