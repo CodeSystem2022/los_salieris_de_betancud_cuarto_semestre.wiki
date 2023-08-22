@@ -2,7 +2,7 @@ En la semana 1 del cuarto semestre retomamos las actividades pendientes del 3er 
 <br>
 
 <h2> Clase01 de Python: </h2>
-<div><a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36160">Aplicación menú Usuario:</a></div>
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36160">Aplicación menú Usuario:</a>
 
 <ul>
   <li>Conexión a una base de datos Postgresql</li>
@@ -12,7 +12,7 @@ En la semana 1 del cuarto semestre retomamos las actividades pendientes del 3er 
 
 
 <h2> Clase01 de JavaScript: </h2>
-<div><a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36165">E-commerce Básico Parte 01:</a></div>
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36165">E-commerce Básico Parte 01:</a>
 
 <ul>
   <li>Configuración del proyecto</li>
@@ -25,7 +25,7 @@ En la semana 1 del cuarto semestre retomamos las actividades pendientes del 3er 
 <a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36212">Aplicación Sistema Estudiantes:</a>
 
 <ul>
-  <li>Conexión a una base de datos Postgresql</li>
-  <li>CRUD de la tabla persona</li>
+  <li>Conexión a una base de datos Mysql</li>
+  <li>CRUD de la tabla usuario</li>
   <li>Menú interactivo en linea de comando</li>
 </ul>
