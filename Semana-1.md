@@ -16,7 +16,7 @@
 
 <h2> Clase01 de JavaScript: </h2>
 
-**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/65d0cc4d9d535ed502b5a93a02b3e616e1985864"> 65d0cc</a>
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/6b418857ac5497e8f67fe7c16a7d0a472e98a2eb"> 6b4188</a>
 
 <a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36165">E-commerce Básico Parte 01:</a>
 
