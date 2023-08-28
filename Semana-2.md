@@ -1,0 +1,1 @@
+En la semana 1 del cuarto semestre retomamos las actividades pendientes del 3er semestre, y comenzamos con un proyecto nuevo llamado "e-commerce2022" en la primer clase de JavaScript.
