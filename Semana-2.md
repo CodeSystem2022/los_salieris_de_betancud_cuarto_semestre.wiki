@@ -1,4 +1,4 @@
-**En la semana 2 del cuarto semestre comenzamos con el uso de Spring Boot en Java en un nuevo proyecto llamado "Aplicación de Sistema Estudiantes", y damos los primeros pasos en Node.**
+**En la semana 2 del cuarto semestre comenzamos con el uso de Spring Boot en Java en un nuevo proyecto llamado "Aplicación Sistema Estudiantes", y damos los primeros pasos en Node.**
 <br>
 
 <h2> Clase02 de Java: </h2>
