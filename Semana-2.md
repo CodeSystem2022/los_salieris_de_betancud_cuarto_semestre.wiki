@@ -16,7 +16,7 @@
 
 <h2> Clase02 de Node: </h2>
 
-**Commit:** <a href=""> ⚠️</a>
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/0087c3895ccef8ae738d72e379e61c9f09304ea0"> 0087c3</a>
 
 <a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36254">Hola Mundo desde Node:</a>
 
