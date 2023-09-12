@@ -23,3 +23,16 @@
 <ul>
   <li>setTimeOut y pruebas en ejecución</li>
 </ul>
+
+
+<h2> Clase02 de Python: </h2>
+
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/eb86d03bb081f51c435cd546ae195daa5cd0aa85"> eb86d0</a>
+
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36267">Profundizando en Python con Sistemas Numéricos:</a>
+
+<ul>
+  <li>Decimal, Binario, Octal y Hexadecimal</li>
+  <li>Constructores int y float</li>
+  <li>Infinito positivo y negativo</li>
+</ul>
