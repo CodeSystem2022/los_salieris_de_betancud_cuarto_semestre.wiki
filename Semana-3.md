@@ -1,4 +1,4 @@
-**En la semana 3 del cuarto semestre avanzamos con el uso de Spring Boot en Java creando la capa de datos y servicios, y damos los primeros pasos en Node.**
+**En la semana 3 del cuarto semestre avanzamos con el uso de Spring Boot en Java creando la capa de datos y servicios, realizamos pruebas en ejecución con Node, aprendemos sobre sistemas numéricos en Python, y continuamos desarrollando el e-commerce en JavaScript **
 <br>
 
 <h2> Clase03 de Java: </h2>
