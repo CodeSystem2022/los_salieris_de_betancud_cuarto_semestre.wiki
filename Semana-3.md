@@ -14,12 +14,12 @@
 </ul>
 
 
-<h2> Clase02 de Node: </h2>
+<h2> Clase03 de Node: </h2>
 
-**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/0087c3895ccef8ae738d72e379e61c9f09304ea0"> 0087c3</a>
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/33ad4f3478c507b119b663a2c9d315a054141aa3"> 33ad4f</a>
 
-<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36254">Hola Mundo desde Node:</a>
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36255">Comenzamos con pruebas en ejecución:</a>
 
 <ul>
-  <li>Variables y Constantes</li>
+  <li>setTimeOut y pruebas en ejecución</li>
 </ul>
