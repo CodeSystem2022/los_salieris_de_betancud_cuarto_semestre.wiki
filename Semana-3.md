@@ -36,3 +36,16 @@
   <li>Constructores int y float</li>
   <li>Infinito positivo y negativo</li>
 </ul>
+
+
+<h2> Clase02 de JavaScript: </h2>
+
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/dc1e6b695c68d7f980d080c5cf36920ea10b5b88"> dc1e6b</a>
+
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36283">E-commerce Básico - Parte 02:</a>
+
+<ul>
+  <li>Boton de compra</li>
+  <li>Boton de carrito de compras</li>
+  <li>Modal de carrito de compras - Parte 1 y 2</li>
+</ul>
