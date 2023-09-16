@@ -1,0 +1,1 @@
+**En la semana 4 del cuarto semestre avanzamos con el uso de Spring Boot en Java implementando la capa de servicios y configurando el logger para debug, aprendemos sobre str, NaN y bool en Python, y continuamos desarrollando el e-commerce en JavaScript añadiendo funcionalidades al modal del carrito de compras **
