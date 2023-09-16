@@ -36,4 +36,5 @@
   <li>Botones +, -, Eliminar del carrito de compras</li>
   <li>Body del carrito de compras</li>
   <li>Footer del carrito de compras</li>
+  <li>Estilos del carrito de compras</li>
 </ul>
