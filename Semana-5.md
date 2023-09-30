@@ -31,6 +31,6 @@
 <a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36285">E-commerce Básico - Parte 04:</a>
 
 <ul>
-  <li>Inicialización de proyecto con express</li>
+  <li>Inicialización de proyecto con Express</li>
   <li>Integración de Mercado Pago</li>
 </ul>
