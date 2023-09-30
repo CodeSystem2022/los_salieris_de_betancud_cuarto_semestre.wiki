@@ -24,15 +24,13 @@
 </ul>
 
 
-<h2> Clase03 de JavaScript: </h2>
+<h2> Clase04 de JavaScript: </h2>
 
-**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/81ad717a1da185ff8f548468fa553731e17aa239"> 81ad71</a>
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/15c6efccd24c3ad772f4a7d42dcccc27a23ddf92"> 15c6ef</a>
 
-<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36284">E-commerce Básico - Parte 03:</a>
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36285">E-commerce Básico - Parte 04:</a>
 
 <ul>
-  <li>Botones +, -, Eliminar del carrito de compras</li>
-  <li>Body del carrito de compras</li>
-  <li>Footer del carrito de compras</li>
-  <li>Estilos del carrito de compras</li>
+  <li>Inicialización de proyecto con express</li>
+  <li>Integración de Mercado Pago</li>
 </ul>
