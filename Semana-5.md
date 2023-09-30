@@ -13,16 +13,14 @@
 </ul>
 
 
-<h2> Clase03 de Python: </h2>
+<h2> Clase05 de Node: </h2>
 
-**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/51fd10f458d0e2f07d47f1441342cfd9f3726f9f"> 51fd10</a>
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/fdee2f0b40f6a9a82c6a362c23d2984030e9aa97"> fdee2f</a>
 
-<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36268">Profundizando en Python con Sistemas Numéricos y String - Parte 2:</a>
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36257">Ejecutamos viendo la asincronía de Node:</a>
 
 <ul>
-  <li>NaN</li>
-  <li>Str</li>
-  <li>Boolean con diferentes tipos de datos</li>
+  <li>Ejecución asincrónica de Node</li>
 </ul>
 
 
