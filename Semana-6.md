@@ -36,3 +36,17 @@
   <li>Configuración del servidor de express</li>
   <li>Creación de controllers y routers para tareas y authenticación</li>
 </ul>
+
+
+<h2> Clase05 de Python: </h2>
+
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/ebb304ac52751c1750621f34167bd2fc54c52dcd"> ebb304</a>
+
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36270">Profundizando en String:</a>
+
+<ul>
+  <li>Método .join()</li>
+  <li>Método .split()</li>
+  <li>Doc strings</li>
+  <li>Inmutabilidad de Strings</li>
+</ul>
