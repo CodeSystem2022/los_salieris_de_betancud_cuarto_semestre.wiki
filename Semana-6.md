@@ -24,13 +24,15 @@
 </ul>
 
 
-<h2> Clase04 de JavaScript: </h2>
+<h2> Clase05 de JavaScript: </h2>
 
-**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/15c6efccd24c3ad772f4a7d42dcccc27a23ddf92"> 15c6ef</a>
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/b84fedaa8be3dfd120bfa6d9f1edc658a8aaa6ed"> b84fed</a>
 
-<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36285">E-commerce Básico - Parte 04:</a>
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36286">Proyecto con stack pern por Daniel Guerrero - Parte 1:</a>
 
 <ul>
   <li>Inicialización de proyecto con Express</li>
-  <li>Integración de Mercado Pago</li>
+  <li>Creación de estructura del proyecto</li>
+  <li>Configuración del servidor de express</li>
+  <li>Creación de controllers y routers para tareas y authenticación</li>
 </ul>
