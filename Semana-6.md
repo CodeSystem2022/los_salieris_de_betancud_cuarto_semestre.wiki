@@ -13,14 +13,14 @@
 </ul>
 
 
-<h2> Clase05 de Node: </h2>
+<h2> Clase06 de Node: </h2>
 
-**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/fdee2f0b40f6a9a82c6a362c23d2984030e9aa97"> fdee2f</a>
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/5e96fd360f30717b3beacee3ca7c214c8ab1ca39"> 5e96fd</a>
 
-<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36257">Ejecutamos viendo la asincronía de Node:</a>
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36258">Variables de Entorno:</a>
 
 <ul>
-  <li>Ejecución asincrónica de Node</li>
+  <li>Variables de entorno</li>
 </ul>
 
 
