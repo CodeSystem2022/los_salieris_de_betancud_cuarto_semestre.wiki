@@ -1,15 +1,16 @@
 **En la semana 7 del cuarto semestre avanzamos con el uso de Spring Boot en Java creando la entidad Libro y sus respectivos servicios, y comenzamos con la interfaz grafica del proyecto "Tienda de Libros", conocemos herramientas de produccion en Node, continuamos con el proyecto "stack pern - parte 1" en JavaScript realizando la conexión con la base de datos y el CRUD de tareas, y seguimos profundizamos el conocimiento de los Strings en Python con el formateo de cadenas**
 <br>
 
-<h2> Clase06 de Java: </h2>
+<h2> Clase07 de Java: </h2>
 
-**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/271033fb0a4f13fefa10bebd57627926f3615084"> 271033</a>
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/e5aa44f96340122cbf808c67e8ac02c14e5f147c"> e5aa44</a>
 
-<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36245">Proyecto Tienda de Libros con SpringBoot y Swing - Parte 01:</a>
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36246">Proyecto Tienda de Libros con SpringBoot y Swing - Parte 02:</a>
 
 <ul>
-  <li>Creación de la estructura del proyecto</li>
-  <li>Configuración de logger y conexión a MySQL</li>
+  <li>Creación de la entidad Libro</li>
+  <li>Creación de servicio para Libro</li>
+  <li>Creación del título de la aplicación en la interfaz gráfica</li>
 </ul>
 
 
