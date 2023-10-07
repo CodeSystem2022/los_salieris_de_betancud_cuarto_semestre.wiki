@@ -1,0 +1,52 @@
+**En la semana 7 del cuarto semestre avanzamos con el uso de Spring Boot en Java creando la entidad Libro y sus respectivos servicios, y comenzamos con la interfaz grafica del proyecto "Tienda de Libros", conocemos herramientas de produccion en Node, continuamos con el proyecto "stack pern - parte 1" en JavaScript realizando la conexión con la base de datos y el CRUD de tareas, y seguimos profundizamos el conocimiento de los Strings en Python con el formateo de cadenas**
+<br>
+
+<h2> Clase06 de Java: </h2>
+
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/271033fb0a4f13fefa10bebd57627926f3615084"> 271033</a>
+
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36245">Proyecto Tienda de Libros con SpringBoot y Swing - Parte 01:</a>
+
+<ul>
+  <li>Creación de la estructura del proyecto</li>
+  <li>Configuración de logger y conexión a MySQL</li>
+</ul>
+
+
+<h2> Clase06 de Node: </h2>
+
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/5e96fd360f30717b3beacee3ca7c214c8ab1ca39"> 5e96fd</a>
+
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36258">Variables de Entorno:</a>
+
+<ul>
+  <li>Variables de entorno</li>
+</ul>
+
+
+<h2> Clase05 de JavaScript: </h2>
+
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/b84fedaa8be3dfd120bfa6d9f1edc658a8aaa6ed"> b84fed</a>
+
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36286">Proyecto con stack pern por Daniel Guerrero - Parte 1:</a>
+
+<ul>
+  <li>Inicialización de proyecto con Express</li>
+  <li>Creación de estructura del proyecto</li>
+  <li>Configuración del servidor de express</li>
+  <li>Creación de controllers y routers para tareas y authenticación</li>
+</ul>
+
+
+<h2> Clase05 de Python: </h2>
+
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/ebb304ac52751c1750621f34167bd2fc54c52dcd"> ebb304</a>
+
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36270">Profundizando en String:</a>
+
+<ul>
+  <li>Método .join()</li>
+  <li>Método .split()</li>
+  <li>Doc strings</li>
+  <li>Inmutabilidad de Strings</li>
+</ul>
