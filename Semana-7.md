@@ -38,15 +38,13 @@
 </ul>
 
 
-<h2> Clase05 de Python: </h2>
+<h2> Clase06 de Python: </h2>
 
-**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/ebb304ac52751c1750621f34167bd2fc54c52dcd"> ebb304</a>
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/bce84cb7ae8721c661c6ef1f7cb2db2477a278cc"> bce84c</a>
 
-<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36270">Profundizando en String:</a>
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36271">Profundizando en String - Parte 2:</a>
 
 <ul>
-  <li>Método .join()</li>
-  <li>Método .split()</li>
-  <li>Doc strings</li>
-  <li>Inmutabilidad de Strings</li>
+  <li>Método .format()</li>
+  <li>Interpolación</li>
 </ul>
