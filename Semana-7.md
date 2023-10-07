@@ -14,14 +14,15 @@
 </ul>
 
 
-<h2> Clase06 de Node: </h2>
+<h2> Clase07 de Node: </h2>
 
-**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/5e96fd360f30717b3beacee3ca7c214c8ab1ca39"> 5e96fd</a>
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/f041213e2522e224dc564ac2ccb7f34a6e1265cc"> f04121</a>
 
-<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36258">Variables de Entorno:</a>
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36259">Herramientas de desarrollo y producción:</a>
 
 <ul>
-  <li>Variables de entorno</li>
+  <li>Instalación de nodemon</li>
+  <li>Instalación de pm2</li>
 </ul>
 
 
