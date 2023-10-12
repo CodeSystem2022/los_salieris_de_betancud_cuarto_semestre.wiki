@@ -24,15 +24,14 @@
 </ul>
 
 
-<h2> Clase06 de JavaScript: </h2>
+<h2> Clase07 de JavaScript: </h2>
 
-**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/e65ce8e148fce8b32fb113ab80dabe8795f57b61"> e65ce8</a>
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/8f185e8bfd2c3a04cf91a5cb2bfe2e989339fecb"> 8f185e</a>
 
-<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36287">Proyecto con stack pern por Daniel Guerrero - Parte 2:</a>
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36288">Proyecto con stack pern por Daniel Guerrero - Parte 3:</a>
 
 <ul>
-  <li>Conexión con la base de datos</li>
-  <li>Actualización de controllers para realizar las consultas a la base de datos</li>
+  <li>Authenticación de usuarios</li>
 </ul>
 
 
