@@ -1,4 +1,4 @@
-**En la semana 7 del cuarto semestre avanzamos con el uso de Spring Boot en Java creando la entidad Libro y sus respectivos servicios, y comenzamos con la interfaz grafica del proyecto "Tienda de Libros", conocemos herramientas de produccion en Node, continuamos con el proyecto "stack pern - parte 1" en JavaScript realizando la conexión con la base de datos y el CRUD de tareas, y seguimos profundizamos el conocimiento de los Strings en Python con el formateo de cadenas**
+**En la semana 7 del cuarto semestre avanzamos con el uso de Spring Boot en Java creando la entidad Libro y sus respectivos servicios, y comenzamos con la interfaz grafica del proyecto "Tienda de Libros", conocemos herramientas de produccion en Node, continuamos con el proyecto "stack pern - parte 2" en JavaScript realizando la conexión con la base de datos y el CRUD de tareas, y seguimos profundizamos el conocimiento de los Strings en Python con el formateo de cadenas**
 <br>
 
 <h2> Clase07 de Java: </h2>
