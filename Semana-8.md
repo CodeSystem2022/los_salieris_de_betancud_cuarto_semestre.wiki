@@ -20,8 +20,7 @@
 <a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36260">callbacks - Cómo gestionar algo asíncrono:</a>
 
 <ul>
-  <li>Instalación de nodemon</li>
-  <li>Instalación de pm2</li>
+  <li>Callback y asincronismo</li>
 </ul>
 
 
