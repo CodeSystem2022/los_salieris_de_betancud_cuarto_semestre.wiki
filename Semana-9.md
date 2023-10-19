@@ -1,4 +1,4 @@
-**En la semana 9 del cuarto semestre avanzamos en Java con la interfaz grafica del proyecto "Tienda de Libros" agregando funcionalidad para agregar un libro nuevo, continuamos aprendiendo sobre callbacks en Node, continuamos con el proyecto "stack pern - parte 3", y analizamos el código del proyecto de Virginia Castellano en Python**
+**En la semana 9 del cuarto semestre avanzamos en Java con la interfaz grafica del proyecto "Tienda de Libros" agregando funcionalidad para agregar un libro nuevo, continuamos aprendiendo sobre callbacks en Node, continuamos con el proyecto "stack pern - parte 4" en JavaScript, y realizamos la instalación de un entorno profesional en Python**
 <br>
 
 <h2> Clase09 de Java: </h2>
@@ -25,23 +25,16 @@
 </ul>
 
 
-<h2> Clase07 de JavaScript: </h2>
+<h2> Clase08 de JavaScript: </h2>
 
-**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/8f185e8bfd2c3a04cf91a5cb2bfe2e989339fecb"> 8f185e</a>
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/48acbb92f51dc52bf774b65e898bba779e6056b0"> 48acbb</a>
 
-<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36288">Proyecto con stack pern por Daniel Guerrero - Parte 3:</a>
-
-<ul>
-  <li>Authenticación de usuarios</li>
-</ul>
-
-
-<h2> Clase07 de Python: </h2>
-
-**Commit:** **No hubo desarrollo en código**
-
-<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36272">Proyecto en Python - será para analizar el código:</a>
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36289">Proyecto con stack pern por Daniel Guerrero - Parte 4:</a>
 
 <ul>
-  <li>Análisis de código</li>
+  <li>JWT y seguridad</li>
+  <li>Cookies</li>
+  <li>Configuración del frontend</li>
+  <li>Primeras pantallas, componentes</li>
+  <li>Formulario de registro</li>
 </ul>
