@@ -26,7 +26,7 @@
 
 <h2> Clase07 de JavaScript: </h2>
 
-**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/8f185e8bfd2c3a04cf91a5cb2bfe2e989339fecb"> 8f185e</a>
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/43e6e77a0f0615c47dba354d4c57c26f149eb5c5"> 43e6e7</a>
 
 <a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36288">Proyecto con stack pern por Daniel Guerrero - Parte 3:</a>
 
