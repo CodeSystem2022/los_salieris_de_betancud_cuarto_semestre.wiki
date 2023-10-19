@@ -1,4 +1,4 @@
-**En la semana 9 del cuarto semestre avanzamos en Java con la interfaz grafica del proyecto "Tienda de Libros" agregando funcionalidad para agregar un libro nuevo, aprendemos sobre callbacks en Node, continuamos con el proyecto "stack pern - parte 3", y analizamos el código del proyecto de Virginia Castellano en Python**
+**En la semana 9 del cuarto semestre avanzamos en Java con la interfaz grafica del proyecto "Tienda de Libros" agregando funcionalidad para agregar un libro nuevo, continuamos aprendiendo sobre callbacks en Node, continuamos con el proyecto "stack pern - parte 3", y analizamos el código del proyecto de Virginia Castellano en Python**
 <br>
 
 <h2> Clase09 de Java: </h2>
@@ -13,14 +13,15 @@
 </ul>
 
 
-<h2> Clase08 de Node: </h2>
+<h2> Clase09 de Node: </h2>
 
-**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/379810d307e4346cc92ff080dd392675279ff9aa"> 379810</a>
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/b3c72ce9123c2449d4d41dd11172ac27db15e7e1"> b3c72c</a>
 
-<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36260">callbacks - Cómo gestionar algo asíncrono:</a>
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36261">Callback Hell - factorizar o sufrir:</a>
 
 <ul>
-  <li>Callback y asincronismo</li>
+  <li>Solución a un callback hell</li>
+  <li>Recursividad</li>
 </ul>
 
 
