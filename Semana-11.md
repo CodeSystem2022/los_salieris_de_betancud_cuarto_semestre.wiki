@@ -12,14 +12,14 @@
 </ul>
 
 
-<h2> Clase10 de Java: </h2>
+<h2> Clase09 de JavaScript: </h2>
 
-**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/7a67a07f236a26a54887c9dd0d59f6d1bb2b69af"> 7a67a0</a>
+**Commit:** <a href="https://github.com/CodeSystem2022/los_salieris_de_betancud_cuarto_semestre/commit/d1b5257d628f46e42086c9b0b90849d30a9c583d"> d1b525</a>
 
-<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36249">Proyecto Tienda de Libros con SpringBoot y Swing - Parte 05:</a>
+<a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36290">Proyecto con stack pern por Daniel Guerrero - Parte 5:</a>
 
 <ul>
-  <li>Boton modificar</li>
-  <li>Boton eliminar</li>
-  <li>Testeo de la aplicación</li>
+  <li>Pantallas de Tareas y Authenticación</li>
+  <li>Integracion back-front</li>
+  <li>Validaciones de datos</li>
 </ul>
