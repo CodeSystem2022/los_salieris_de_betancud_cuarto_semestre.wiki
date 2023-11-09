@@ -8,5 +8,11 @@
 <a href="https://campus.frsr.utn.edu.ar/moodle/mod/lesson/view.php?id=36265">Módulos - global:</a>
 
 <ul>
-  <li>setTimeout, setInterval, setImmediate, require, process, __dirname, __filename</li>
+  <li>setTimeout</li>
+  <li>setInterval</li>
+  <li>setImmediate</li>
+  <li>require</li>
+  <li>process</li>
+  <li>__dirname</li>
+  <li>__filename</li>
 </ul>
